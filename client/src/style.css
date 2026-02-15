@@ -1,0 +1,242 @@
+:root {
+  --primary: #000000;
+  --bg: #ffffff;
+  --card-bg: #ffffff;
+  --text: #000000;
+  --text-muted: #000000;
+  --border: #000000;
+  --border-width: 4px;
+  --shadow: 8px 8px 0px #000000;
+  --shadow-small: 4px 4px 0px #000000;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  background-color: var(--bg);
+  color: var(--text);
+  min-height: 100vh;
+  padding: 2rem;
+  line-height: 1.5;
+}
+
+#app {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+/* Minimalist Card Style */
+.neobrutal-card {
+  background: var(--card-bg);
+  border: var(--border-width) solid var(--border);
+  box-shadow: var(--shadow);
+  padding: 2.5rem;
+  margin-bottom: 2rem;
+}
+
+.header {
+  text-align: left;
+  margin-bottom: 3rem;
+  border-bottom: var(--border-width) solid var(--border);
+  padding-bottom: 1.5rem;
+}
+
+.header h1 {
+  font-size: 4rem;
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: -0.04em;
+  line-height: 1;
+  margin-bottom: 0.5rem;
+}
+
+.header p {
+  font-size: 1.25rem;
+  font-weight: 500;
+}
+
+/* Form Elements */
+.search-container {
+  display: flex;
+  gap: 0;
+  margin-bottom: 3rem;
+  box-shadow: var(--shadow);
+}
+
+input {
+  flex: 1;
+  border: var(--border-width) solid var(--border);
+  padding: 1.25rem 1.5rem;
+  font-size: 1.25rem;
+  font-weight: 600;
+  outline: none;
+  font-family: inherit;
+}
+
+button {
+  background: #000;
+  color: #fff;
+  border: var(--border-width) solid var(--border);
+  border-left: none;
+  padding: 0 2.5rem;
+  font-size: 1.25rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: all 0.1s ease;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+button:hover {
+  background: #333;
+}
+
+button:active {
+  transform: translate(2px, 2px);
+}
+
+button:disabled {
+  background: #999;
+  cursor: not-allowed;
+}
+
+/* Layout */
+.results-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2.5rem;
+}
+
+@media (max-width: 850px) {
+  .results-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.section-container {
+  border: var(--border-width) solid var(--border);
+  box-shadow: var(--shadow);
+  padding: 1.5rem;
+  background: #fff;
+}
+
+.section-title {
+  font-size: 1.5rem;
+  font-weight: 900;
+  text-transform: uppercase;
+  margin-bottom: 1.5rem;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding-bottom: 1rem;
+  border-bottom: 2px solid #000;
+}
+
+/* Sponsor List */
+.sponsor-item {
+  padding: 1rem;
+  border: 2px solid #000;
+  margin-bottom: 1rem;
+  box-shadow: var(--shadow-small);
+}
+
+.sponsor-name {
+  font-size: 1.2rem;
+  font-weight: 800;
+  margin-bottom: 0.25rem;
+}
+
+.sponsor-location {
+  font-weight: 500;
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  margin-bottom: 1rem;
+}
+
+.badge-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.badge {
+  padding: 0.25rem 0.75rem;
+  border: 2px solid #000;
+  font-weight: 800;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  background: #fff;
+}
+
+/* AI Results */
+.search-results {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.search-item {
+  border-bottom: 2px solid #eee;
+  padding-bottom: 1.5rem;
+}
+
+.search-item:last-child {
+  border-bottom: none;
+}
+
+.search-url {
+  font-size: 0.875rem;
+  font-weight: 700;
+  text-transform: lowercase;
+  margin-bottom: 0.25rem;
+  display: block;
+}
+
+.search-title {
+  font-size: 1.5rem;
+  font-weight: 900;
+  color: #000;
+  text-decoration: underline;
+  text-decoration-thickness: 3px;
+  display: block;
+  margin-bottom: 0.5rem;
+}
+
+.search-snippet {
+  font-size: 1rem;
+  font-weight: 500;
+  line-height: 1.4;
+}
+
+.status-indicator {
+  padding: 1rem;
+  border: var(--border-width) solid var(--border);
+  box-shadow: var(--shadow-small);
+  margin-bottom: 2rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  background: #fff;
+}
+
+.loading-item {
+  padding: 4rem 2rem;
+  text-align: center;
+  font-weight: 900;
+  text-transform: uppercase;
+  border: 2px dashed #000;
+}
